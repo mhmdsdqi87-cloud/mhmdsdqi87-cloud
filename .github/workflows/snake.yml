@@ -1,4 +1,4 @@
-name: 🐍 Contribution Snake
+name: Contribution Snake
 
 on:
   schedule:
@@ -22,7 +22,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2300e5ff&color_dots=%230d1117,%23023440,%23055768,%2300b4d8,%2300ff9c
 
       - name: Publish snake to the output branch
         uses: crazy-max/ghaction-github-pages@v4
