@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="34" viewBox="0 0 1000 34" role="img" aria-label="Data stream divider">
 <title>Data stream divider</title>
-<desc>Animated dashed divider with gold diamonds. Pure SVG.</desc>
+<desc>Animated dashed divider with pulsing gold diamonds. Pure SVG.</desc>
 
 <defs>
   <radialGradient id="bgGlow" cx="50%" cy="44%" r="55%">
-    <stop offset="0%"  stop-color="#014754" stop-opacity="0.5"/>
-    <stop offset="45%" stop-color="#012d36" stop-opacity="0.28"/>
+    <stop offset="0%"  stop-color="#014754" stop-opacity="0.55"/>
+    <stop offset="45%" stop-color="#012d36" stop-opacity="0.3"/>
     <stop offset="100%" stop-color="#012d36" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="irisGrad" cx="50%" cy="50%" r="50%">
@@ -24,21 +24,37 @@
     <stop offset="55%"  stop-color="#000000" stop-opacity="0"/>
     <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
   </radialGradient>
+  <radialGradient id="redVig" cx="50%" cy="48%" r="72%">
+    <stop offset="50%"  stop-color="#ff2d78" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#ff2d78" stop-opacity="0.45"/>
+  </radialGradient>
   <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%"  stop-color="#7dfbff" stop-opacity="0"/>
     <stop offset="50%" stop-color="#7dfbff" stop-opacity="0.9"/>
     <stop offset="100%" stop-color="#7dfbff" stop-opacity="0"/>
   </linearGradient>
+  <linearGradient id="redBeamGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%"  stop-color="#ff2d78" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#ff2d78" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#ff2d78" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.28"/>
+  </linearGradient>
   <linearGradient id="footGrad" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%"  stop-color="#00e5ff"/>
-    <stop offset="50%" stop-color="#ffd166"/>
+    <stop offset="50%" stop-color="#ffd166">
+      <animate attributeName="stop-color" values="#ffd166;#ff2d78;#ffd166"
+        keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite"/>
+    </stop>
     <stop offset="100%" stop-color="#00e5ff"/>
   </linearGradient>
   <pattern id="gridP" width="46" height="46" patternUnits="userSpaceOnUse">
     <path d="M46 0H0V46" fill="none" stroke="#0a323c" stroke-width="1"/>
   </pattern>
   <pattern id="scanP" width="6" height="4" patternUnits="userSpaceOnUse">
-    <rect x="0" y="0" width="6" height="1" fill="#7dfbff" opacity="0.05"/>
+    <rect x="0" y="0" width="6" height="1" fill="#7dfbff" opacity="0.07"/>
   </pattern>
   <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
     <feGaussianBlur stdDeviation="3" result="b"/>
@@ -48,4 +64,8 @@
     <feGaussianBlur stdDeviation="6" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-</defs><rect width="1000" height="34" fill="#02070c"/><line x1="40" y1="17" x2="395" y2="17" stroke="#0f4550" stroke-width="1.5" stroke-dasharray="8 10"><animate attributeName="stroke-dashoffset" values="0;-36" dur="2.4s" repeatCount="indefinite"/></line><line x1="605" y1="17" x2="960" y2="17" stroke="#0f4550" stroke-width="1.5" stroke-dasharray="8 10"><animate attributeName="stroke-dashoffset" values="0;36" dur="2.4s" repeatCount="indefinite"/></line><rect x="410" y="12" width="10" height="10" transform="rotate(45 415 17)" fill="#02141b" stroke="#ffd166" stroke-width="1.5"/><rect x="580" y="12" width="10" height="10" transform="rotate(45 585 17)" fill="#02141b" stroke="#ffd166" stroke-width="1.5"/><text x="500" y="21" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" letter-spacing="5" fill="#ffd166">DATA STREAM</text></svg>
+  <filter id="glowRed" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs><rect width="1000" height="34" fill="#02070c"/><line x1="40" y1="17" x2="395" y2="17" stroke="#0f4550" stroke-width="1.5" stroke-dasharray="8 10"><animate attributeName="stroke-dashoffset" values="0;-36" dur="1.2s" repeatCount="indefinite"/></line><line x1="605" y1="17" x2="960" y2="17" stroke="#0f4550" stroke-width="1.5" stroke-dasharray="8 10"><animate attributeName="stroke-dashoffset" values="0;36" dur="1.2s" repeatCount="indefinite"/></line><rect x="410" y="12" width="10" height="10" transform="rotate(45 415 17)" fill="#02141b" stroke="#ffd166" stroke-width="1.5"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/><animate attributeName="stroke" values="#ffd166;#ff2d78;#ffd166" keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite"/></rect><rect x="580" y="12" width="10" height="10" transform="rotate(45 585 17)" fill="#02141b" stroke="#ffd166" stroke-width="1.5"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/><animate attributeName="stroke" values="#ffd166;#ff2d78;#ffd166" keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite"/></rect><text x="500" y="21" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" letter-spacing="5" fill="#ffd166">DATA STREAM</text></svg>
