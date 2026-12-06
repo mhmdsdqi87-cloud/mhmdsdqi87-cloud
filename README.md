@@ -18,7 +18,11 @@
 
 </div>
 
-## ▮ OPERATOR DOSSIER
+<div align="center">
+
+<img src=".github/assets/hdr_01_dossier.svg?v=1" alt="OPERATOR DOSSIER — animated section header" width="100%">
+
+</div>
 
 > **▸ ACCESS GRANTED** — you are inside the public perimeter of the TEKA network.
 
@@ -35,9 +39,9 @@
 
 <br>
 
-## ▮ SECURE SHELL
-
 <div align="center">
+
+<img src=".github/assets/hdr_02_shell.svg?v=1" alt="SECURE SHELL — animated section header" width="100%">
 
 <img src=".github/assets/terminal.svg?v=3" alt="TEKA secure shell: system initialization, security protocols, network status, developer profile, project database and live diagnostics." width="100%">
 
@@ -45,20 +49,42 @@
 
 <br>
 
-## ▮ PROJECT DATABASE
+<div align="center">
 
-All four modules verified live from the GitHub registry:
+<img src=".github/assets/hdr_03_projects.svg?v=1" alt="PROJECT DATABASE — animated section header" width="100%">
 
-| `MODULE` | `BRIEFING` | `STACK` | `ACCESS` |
-| --- | --- | --- | --- |
-| [`TEKA`](https://github.com/mhmdsdqi87-cloud/TEKA) | Core TEKA platform — next-generation technology systems. **Live deployment:** [teka-ob5i.vercel.app](https://teka-ob5i.vercel.app/) | `TypeScript` | `[PUBLIC]` |
-| [`TEKA-NEXUS`](https://github.com/mhmdsdqi87-cloud/TEKA-NEXUS) | Social network for developers + free 300-lesson coding academy + 12 coding-game modules · Next.js 16 · PWA · 7 languages. **Live deployment:** [teka-nexus.vercel.app](https://teka-nexus.vercel.app) | `TypeScript` | `[PUBLIC]` |
-| [`TEKA_raast`](https://github.com/mhmdsdqi87-cloud/TEKA_raast) | RTL engineering for AI coding agents — 6 agent skills, doctor CLI (17 rules · fa/ar/he/es profiles), benchmark, GitHub Action and a zero-install browser playground | `Python` | `[PUBLIC]` |
-| [`TEKA_QURAN`](https://github.com/mhmdsdqi87-cloud/TEKA_QURAN) | **حافظ** — AI Quran memorization studio: recite aloud, live word-by-word tracking, instant mistake alerts and a real AI teacher · installable PWA · open source | `TypeScript` | `[PUBLIC]` |
+</div>
+
+All four modules verified live from the GitHub registry — open any card to enter its repository:
+
+<table>
+<tr>
+<td width="50%" align="center">
+  <a href="https://github.com/mhmdsdqi87-cloud/TEKA"><img src=".github/assets/card_teka.svg?v=1" alt="TEKA — core platform, live deployment at teka-ob5i.vercel.app" width="100%"></a>
+</td>
+<td width="50%" align="center">
+  <a href="https://github.com/mhmdsdqi87-cloud/TEKA-NEXUS"><img src=".github/assets/card_nexus.svg?v=1" alt="TEKA-NEXUS — developer social network and free coding academy" width="100%"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <a href="https://github.com/mhmdsdqi87-cloud/TEKA_raast"><img src=".github/assets/card_raast.svg?v=1" alt="TEKA_raast — RTL engineering toolkit for AI coding agents" width="100%"></a>
+</td>
+<td width="50%" align="center">
+  <a href="https://github.com/mhmdsdqi87-cloud/TEKA_QURAN"><img src=".github/assets/card_quran.svg?v=1" alt="TEKA_QURAN — AI Quran memorization studio" width="100%"></a>
+</td>
+</tr>
+</table>
 
 <br>
 
-## ▮ TELEMETRY // GITHUB SIGNALS
+<div align="center">
+
+<img src=".github/assets/hdr_04_telemetry.svg?v=1" alt="TELEMETRY // GITHUB SIGNALS — animated section header" width="100%">
+
+<img src=".github/assets/telemetry_strip.svg?v=1" alt="Live registry readout: 15 public modules, 18 stars earned, 2 operators watching, grid registration June 2026, repo language map" width="100%">
+
+</div>
 
 <!-- Cards are rendered live by public services (github-readme-stats, streak-stats,
      github-readme-activity-graph). They always reflect real account data.
@@ -85,9 +111,9 @@ All four modules verified live from the GitHub registry:
 
 <br>
 
-## ▮ CONTRIBUTION GRID // SNAKE PROTOCOL
-
 <div align="center">
+
+<img src=".github/assets/hdr_05_snake.svg?v=1" alt="CONTRIBUTION GRID // SNAKE PROTOCOL — animated section header" width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mhmdsdqi87-cloud/mhmdsdqi87-cloud/output/github-contribution-grid-snake-dark.svg">
