@@ -14,6 +14,8 @@
 
 <img src=".github/assets/divider.svg?v=3" alt="" width="100%">
 
+<img src=".github/assets/anonymous.svg?v=1" alt="Anonymous — Guy Fawkes mask drawing itself in bone-white line art while the manifesto decrypts line by line: we are anonymous, we are legion, we do not forgive, we do not forget, expect us." width="100%">
+
 </div>
 
 ## ▮ OPERATOR DOSSIER
