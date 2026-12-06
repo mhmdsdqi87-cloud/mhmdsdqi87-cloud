@@ -1,7 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="34" viewBox="0 0 1000 34" role="img" aria-label="Data stream divider">
 <title>Data stream divider</title>
-<desc>Animated dashed divider with pulsing gold diamonds. Pure SVG.</desc>
-
+<desc>Animated divider: flowing dashed relay, data packets, shimmer sweep and spinning gold diamonds. Pure SVG.</desc>
+<style type="text/css"><![CDATA[
+@keyframes dfl{0%,86%{opacity:1}87%,92%{opacity:.25}93%,100%{opacity:1}}
+@keyframes dgA{0%,100%{transform:translate(-2px,0);opacity:.5}10%{opacity:0}14%{opacity:.5;transform:translate(-5px,0)}40%{opacity:0}44%{opacity:.45;transform:translate(-2px,0)}70%{opacity:0}}
+@keyframes dgB{0%,100%{transform:translate(2px,0);opacity:.5}12%{opacity:0}16%{opacity:.5;transform:translate(5px,0)}44%{opacity:0}48%{opacity:.45;transform:translate(2px,0)}74%{opacity:0}}
+.dfl{animation:dfl 3.4s infinite}
+.dgA{animation:dgA 2.6s infinite steps(1,end)}
+.dgB{animation:dgB 2.6s infinite steps(1,end)}
+@media (prefers-reduced-motion:reduce){*{animation:none !important}}
+]]></style>
 <defs>
   <radialGradient id="bgGlow" cx="50%" cy="44%" r="55%">
     <stop offset="0%"  stop-color="#014754" stop-opacity="0.55"/>
@@ -42,6 +50,20 @@
     <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
     <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.28"/>
   </linearGradient>
+  <linearGradient id="cometGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%"  stop-color="#d6ffe9" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#d6ffe9" stop-opacity="0.9"/>
+  </linearGradient>
+  <linearGradient id="crtBand" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%"  stop-color="#000000" stop-opacity="0"/>
+    <stop offset="78%" stop-color="#000000" stop-opacity="0.3"/>
+    <stop offset="100%" stop-color="#7dfbff" stop-opacity="0.06"/>
+  </linearGradient>
+  <linearGradient id="hBand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%"  stop-color="#000000" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#000000" stop-opacity="0.4"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+  </linearGradient>
   <linearGradient id="footGrad" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0%"  stop-color="#00e5ff"/>
     <stop offset="50%" stop-color="#ffd166">
@@ -68,4 +90,4 @@
     <feGaussianBlur stdDeviation="5" result="b"/>
     <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-</defs><rect width="1000" height="34" fill="#02070c"/><line x1="40" y1="17" x2="395" y2="17" stroke="#0f4550" stroke-width="1.5" stroke-dasharray="8 10"><animate attributeName="stroke-dashoffset" values="0;-36" dur="1.2s" repeatCount="indefinite"/></line><line x1="605" y1="17" x2="960" y2="17" stroke="#0f4550" stroke-width="1.5" stroke-dasharray="8 10"><animate attributeName="stroke-dashoffset" values="0;36" dur="1.2s" repeatCount="indefinite"/></line><rect x="410" y="12" width="10" height="10" transform="rotate(45 415 17)" fill="#02141b" stroke="#ffd166" stroke-width="1.5"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/><animate attributeName="stroke" values="#ffd166;#ff2d78;#ffd166" keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite"/></rect><rect x="580" y="12" width="10" height="10" transform="rotate(45 585 17)" fill="#02141b" stroke="#ffd166" stroke-width="1.5"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/><animate attributeName="stroke" values="#ffd166;#ff2d78;#ffd166" keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite"/></rect><text x="500" y="21" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" letter-spacing="5" fill="#ffd166">DATA STREAM</text></svg>
+</defs><rect width="1000" height="34" fill="#02070c"/><rect width="1000" height="34" fill="url(#gridP)" opacity="0.12"/><line x1="40" y1="17" x2="395" y2="17" stroke="#0f4550" stroke-width="1.5" stroke-dasharray="8 10"><animate attributeName="stroke-dashoffset" values="0;-36" dur="1.2s" repeatCount="indefinite"/></line><line x1="605" y1="17" x2="960" y2="17" stroke="#0f4550" stroke-width="1.5" stroke-dasharray="8 10"><animate attributeName="stroke-dashoffset" values="0;36" dur="1.2s" repeatCount="indefinite"/></line><circle r="2.2" fill="#00e5ff" opacity="0.9"><animateMotion dur="2.6s" repeatCount="indefinite" path="M40 17 H395"/></circle><circle r="2.2" fill="#ffd166" opacity="0.9"><animateMotion dur="2.6s" begin="-1.3s" repeatCount="indefinite" path="M960 17 H605"/></circle><circle r="2.6" fill="#ff2d78" opacity="0"><animateMotion dur="4s" begin="-1.7s" repeatCount="indefinite" path="M40 17 H960"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.42;0.44;0.58;0.6;1" calcMode="discrete" dur="4s" begin="-1.7s" repeatCount="indefinite"/></circle><g opacity="0.4"><animateTransform attributeName="transform" type="translate" values="-80 0;1080 0" dur="3.2s" repeatCount="indefinite"/><rect x="-60" y="8" width="120" height="18" fill="url(#beamGrad)" opacity="0.5"/></g><rect x="410" y="12" width="10" height="10" fill="#02141b" stroke="#ffd166" stroke-width="1.5" transform="rotate(45 415 17)"><animateTransform attributeName="transform" type="rotate" from="45 415 17" to="405 415 17" dur="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/><animate attributeName="stroke" values="#ffd166;#ff2d78;#ffd166" keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite"/></rect><rect x="580" y="12" width="10" height="10" fill="#02141b" stroke="#ffd166" stroke-width="1.5" transform="rotate(45 585 17)"><animateTransform attributeName="transform" type="rotate" from="405 585 17" to="45 585 17" dur="4.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/><animate attributeName="stroke" values="#ffd166;#ff2d78;#ffd166" keyTimes="0;0.5;1" dur="9s" repeatCount="indefinite"/></rect><text x="500" y="21" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" letter-spacing="5" fill="#00e5ff" opacity="0.5" class="dgA">DATA STREAM</text><text x="500" y="21" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" letter-spacing="5" fill="#ff2d78" opacity="0.5" class="dgB">DATA STREAM</text><text x="500" y="21" text-anchor="middle" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" letter-spacing="5" fill="#ffd166" class="dfl">DATA STREAM</text></svg>
