@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img">
+<defs>
+  <radialGradient id="bgG" cx="50%" cy="42%" r="75%">
+    <stop offset="0%" stop-color="#161009"/>
+    <stop offset="55%" stop-color="#0e0b07"/>
+    <stop offset="100%" stop-color="#070503"/>
+  </radialGradient>
+  <linearGradient id="navyG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#212c40"/>
+    <stop offset="55%" stop-color="#161d2c"/>
+    <stop offset="100%" stop-color="#0f1420"/>
+  </linearGradient>
+  <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%"  stop-color="#8a6d1f"/>
+    <stop offset="30%" stop-color="#d4af37"/>
+    <stop offset="50%" stop-color="#ffe9a3"/>
+    <stop offset="70%" stop-color="#d4af37"/>
+    <stop offset="100%" stop-color="#8a6d1f"/>
+  </linearGradient>
+  <linearGradient id="frameG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%"   stop-color="#9c7f4e"/>
+    <stop offset="50%"  stop-color="#f0d78a"/>
+    <stop offset="100%" stop-color="#9c7f4e"/>
+  </linearGradient>
+  <radialGradient id="vig" cx="50%" cy="46%" r="72%">
+    <stop offset="0%"  stop-color="#000000" stop-opacity="0"/>
+    <stop offset="72%" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0.58"/>
+  </radialGradient>
+  <linearGradient id="shim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%"  stop-color="#fff2c4" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#fff2c4" stop-opacity="0.8"/>
+    <stop offset="100%" stop-color="#fff2c4" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="glowG" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="2.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="glowBig" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs><defs><linearGradient id="ggL" gradientUnits="userSpaceOnUse" x1="0" y1="54" x2="0" y2="92"><stop offset="0%" stop-color="#8a6d1f"/><stop offset="30%" stop-color="#d4af37"/><stop offset="50%" stop-color="#ffe9a3"/><stop offset="70%" stop-color="#d4af37"/><stop offset="100%" stop-color="#8a6d1f"/></linearGradient></defs><rect width="1000" height="120" fill="url(#bgG)"/><rect x="496" y="26" width="8" height="8" fill="#d4af37" opacity="1" transform="rotate(45 500 30)"/><line x1="150" y1="72" x2="330" y2="72" stroke="#d4af37" stroke-width="1" opacity="0.5"/><line x1="670" y1="72" x2="850" y2="72" stroke="#d4af37" stroke-width="1" opacity="0.5"/><circle cx="150" cy="72" r="1.6" fill="#f5d76e" opacity="0.9"><animateMotion path="M 150 72 L 330 72" dur="7.5s" begin="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="7.5s" begin="2.6s" repeatCount="indefinite"/></circle><circle cx="850" cy="72" r="1.6" fill="#f5d76e" opacity="0.9"><animateMotion path="M 850 72 L 670 72" dur="7.5s" begin="5.800000000000001s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="7.5s" begin="5.800000000000001s" repeatCount="indefinite"/></circle><rect x="339.4" y="69.4" width="5.2" height="5.2" fill="#d4af37" opacity="0.8" transform="rotate(45 342 72)"/><rect x="655.4" y="69.4" width="5.2" height="5.2" fill="#d4af37" opacity="0.8" transform="rotate(45 658 72)"/><text x="500" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="12" fill="url(#ggL)">THE CRAFT</text><mask id="mHd" maskUnits="userSpaceOnUse" x="150" y="42" width="700" height="62"><text x="500" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="12" fill="#ffffff">THE CRAFT</text></mask><rect x="110" y="50" width="150" height="46" fill="url(#shim)" mask="url(#mHd)"><animate attributeName="x" values="110;800" dur="7s" begin="2.4s" repeatCount="indefinite"/></rect><text x="500" y="103" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10" letter-spacing="5" fill="#9d8c5f">DISCIPLINES OF THE HOUSE</text><g transform="translate(150 54)"><circle r="1.1" fill="#f5d76e" opacity="0.5"><animate attributeName="opacity" values="0.12;0.75;0.12" dur="3.8s" begin="0.8s" repeatCount="indefinite"/></circle><animateTransform attributeName="transform" type="translate" additive="sum" values="0 6;0 -30" dur="9.9s" begin="0.8s" repeatCount="indefinite"/></g><g transform="translate(855 43)"><circle r="1.2" fill="#f5d76e" opacity="0.5"><animate attributeName="opacity" values="0.12;0.75;0.12" dur="4.3s" begin="1.4s" repeatCount="indefinite"/></circle><animateTransform attributeName="transform" type="translate" additive="sum" values="0 6;0 -30" dur="11.2s" begin="1.4s" repeatCount="indefinite"/></g><g transform="translate(500 22)"><circle r="0.9" fill="#f5d76e" opacity="0.5"><animate attributeName="opacity" values="0.12;0.75;0.12" dur="3.1s" begin="1.8s" repeatCount="indefinite"/></circle><animateTransform attributeName="transform" type="translate" additive="sum" values="0 6;0 -30" dur="8.1s" begin="1.8s" repeatCount="indefinite"/></g></svg>
